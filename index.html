@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hamza Hemimy | Portfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Loading Screen -->
+    <div id="loading-screen" class="loading-screen">
+        <div class="loading-content">
+            <div class="loading-spinner">
+                <div class="spinner-ring"></div>
+                <div class="spinner-ring"></div>
+                <div class="spinner-ring"></div>
+            </div>
+            <h3 class="loading-text">Loading Portfolio...</h3>
+        </div>
+    </div>
+
+    <nav class="navbar navbar-expand-lg fixed-top px-3">
+        <div class="container">
+            <a class="navbar-brand text-primary fw-bold" href="#">
+                <i class="bi bi-code-slash me-2"></i>Hamza Hemimy
+            </a>
+            <div class="d-flex align-items-center">
+                <button id="theme-toggle" class="btn btn-outline-primary btn-sm me-3 rounded-pill px-3">
+                    <i class="bi bi-sun-fill me-1" id="theme-icon"></i>
+                    <span id="theme-text">Light</span>
+                </button>
+                <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+            </div>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="About.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="Projects.html">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="Conatct.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header id="home" class="hero-section d-flex align-items-center justify-content-center text-center">
+        <!-- Floating Elements -->
+        <div class="floating-elements">
+            <div class="floating-shape shape-1"></div>
+            <div class="floating-shape shape-2"></div>
+            <div class="floating-shape shape-3"></div>
+            <div class="floating-shape shape-4"></div>
+            <div class="floating-shape shape-5"></div>
+        </div>
+        <div class="container">
+            <div class="welcome-badge mb-3">👋 Welcome to my portfolio</div>
+            <h1 class="display-3 fw-bold mb-3">Hi, I'm <span class="gradient-text">Hamza Hemimy</span></h1>
+            <h3 class="h5 mb-4 text-secondary-emphasis">
+                <i class="bi bi-code-slash"></i> 
+                <span id="typing-text"></span>
+                <span class="cursor">|</span>
+            </h3>
+            <p class="lead mx-auto mb-5" style="max-width: 700px;">
+                Crafting beautiful, responsive, and user-friendly web experiences with modern technologies. 
+                Passionate about clean code and elegant design.
+            </p>
+            <div class="d-flex justify-content-center gap-3 mb-5">
+                <a href="#projects" class="btn btn-primary btn-lg rounded-pill px-4">View Projects <i class="bi bi-arrow-right"></i></a>
+                <a href="#contact" class="btn btn-outline-primary btn-lg rounded-pill px-4">Contact Me</a>
+            </div>
+            
+        </div>
+    </header>
+    <!-- <section id="about" class="py-5">
+    <div class="container">
+        <h2 class="display-4 fw-bold text-center mb-5">About <span class="text-primary border-bottom border-3 border-primary">Me</span></h2>
+        
+        <div class="row g-4 mb-5">
+            <div class="col-lg-4 text-center">
+                <div class="profile-container mx-auto mb-4">
+                    <img src="WhatsApp Image 2026-03-27 at 6.51.11 PM.jpeg" class="profile-img" alt="Hamza Hemimy">
+                    <div class="glow-ring"></div>
+                </div>
+            </div>
+            <div class="col-lg-8">
+                <h3 class="text-primary mb-3">Hi, I'm Hamza!</h3>
+                <p class="lead">I'm a passionate Front-End Developer with over 5 years of experience in creating beautiful, responsive, and user-friendly web applications. I specialize in modern web technologies and love bringing creative ideas to life through code.</p>
+                <div class="d-flex gap-3 mt-4">
+                    <button class="btn btn-primary rounded-pill px-4">
+                        <i class="bi bi-download me-2"></i>Download CV
+                    </button>
+                    <a href="#contact" class="btn btn-outline-primary rounded-pill px-4">Hire Me</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="row g-3">
+            <div class="col-md-6 col-lg-4">
+                <div class="info-card p-4 rounded-4 border border-secondary">
+                    <div class="d-flex align-items-center gap-3">
+                        <i class="bi bi-person text-primary fs-3"></i>
+                        <div>
+                            <small class="text-secondary d-block">Name</small>
+                            <span class="fw-bold">Hamza Hemimy</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+                <div class="info-card p-4 rounded-4 border border-secondary">
+                    <div class="d-flex align-items-center gap-3">
+                        <i class="bi bi-telephone text-primary fs-3"></i>
+                        <div>
+                            <small class="text-secondary d-block">Phone</small>
+                            <span class="fw-bold">+1 234 567 8900</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+                <div class="info-card p-4 rounded-4 border border-secondary">
+                    <div class="d-flex align-items-center gap-3">
+                        <i class="bi bi-briefcase text-primary fs-3"></i>
+                        <div>
+                            <small class="text-secondary d-block">Experience</small>
+                            <span class="fw-bold">2+ Years</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+                <div class="info-card p-4 rounded-4 border border-secondary">
+                    <div class="d-flex align-items-center gap-3">
+                        <i class="bi bi-calendar-event text-primary fs-3"></i>
+                        <div>
+                            <small class="text-secondary d-block">Age</small>
+                            <span class="fw-bold">19 Years</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+                <div class="info-card p-4 rounded-4 border border-secondary">
+                    <div class="d-flex align-items-center gap-3">
+                        <i class="bi bi-geo-alt text-primary fs-3"></i>
+                        <div>
+                            <small class="text-secondary d-block">Address</small>
+                            <span class="fw-bold">Alex, Egypt</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+                <div class="info-card p-4 rounded-4 border border-secondary">
+                    <div class="d-flex align-items-center gap-3">
+                        <i class="bi bi-check-circle text-primary fs-3"></i>
+                        <div>
+                            <small class="text-secondary d-block">Freelance</small>
+                            <span class="fw-bold text-primary">Available</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="mt-5 pt-5">
+            <h2 class="display-5 fw-bold text-center mb-5 text-primary">Skills & Technologies</h2>
+            <div class="d-flex flex-wrap justify-content-center gap-3">
+                <span class="skill-badge">HTML5</span>
+                <span class="skill-badge">CSS3</span>
+                <span class="skill-badge">JavaScript</span>
+                <span class="skill-badge">TypeScript</span>
+                <span class="skill-badge">React</span>
+                <span class="skill-badge">Next.js</span>
+                <span class="skill-badge">Tailwind CSS</span>
+                <span class="skill-badge">Git</span>
+                <span class="skill-badge">Responsive Design</span>
+                <span class="skill-badge">UI/UX</span>
+                <span class="skill-badge">REST APIs</span>
+                <span class="skill-badge">Performance</span>
+            </div>
+        </div>
+    </div>
+</section> -->
+<!-- <section id="projects" class="py-5">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h2 class="display-4 fw-bold">My <span class="text-primary">Projects</span></h2>
+            <p class="text-secondary">A collection of my recent work showcasing web development skills and creative solutions</p>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-12">
+                <div class="project-card featured-card p-3 rounded-4 border border-secondary">
+                    <div class="row g-0 align-items-center">
+                        <div class="col-md-6 position-relative">
+                            <span class="badge badge-featured"><i class="bi bi-star-fill"></i> Featured</span>
+                            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=600" class="img-fluid rounded-3" alt="Project 1">
+                        </div>
+                        <div class="col-md-6 p-4">
+                            <h3 class="text-primary fw-bold">Onsit-4</h3>
+                            <p class="text-secondary-emphasis">A modern and responsive website showcasing advanced frontend techniques and elegant design patterns.</p>
+                            <a href=" https://hamzahemimy.github.io/onsit-4/" class="btn btn-primary rounded-pill mt-2">Live Demo <i class="bi bi-box-arrow-up-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="project-card p-3 rounded-4 border border-secondary h-100">
+                    <div class="position-relative mb-3">
+                        <span class="badge badge-featured"><i class="bi bi-star-fill"></i> Featured</span>
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=600" class="img-fluid rounded-3" alt="Project 2">
+                    </div>
+                    <h4 class="text-primary fw-bold">Onsit-3</h4>
+                    <p class="text-secondary">Creative portfolio website with stunning animations and interactive user interface elements.</p>
+                    <a href=" https://hamzahemimy.github.io/onsit3/" class="btn btn-primary rounded-pill">Live Demo <i class="bi bi-box-arrow-up-right"></i></a>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="project-card p-3 rounded-4 border border-secondary h-100">
+                    <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=600" class="img-fluid rounded-3 mb-3" alt="Project 3">
+                    <h4 class="text-primary fw-bold">Onsite One</h4>
+                    <p class="text-secondary">Professional business website with clean layout and optimized performance for better user experience.</p>
+                    <a href=" https://hamzahemimy.github.io/Onsite-one/" class="btn btn-primary rounded-pill">Live Demo <i class="bi bi-box-arrow-up-right"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="cta-box mt-5 p-5 rounded-4 text-center border border-primary">
+            <h2 class="fw-bold">Have a project in mind?</h2>
+            <p class="text-secondary mb-4">I'm always open to discussing new projects, creative ideas, or opportunities to be part of your vision.</p>
+            <button class="btn btn-primary btn-lg rounded-pill px-5">Let's Talk</button>
+        </div>
+    </div>
+</section> -->
+<!-- <section id="contact" class="py-5">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h2 class="display-4 fw-bold">Get In <span class="text-primary">Touch</span></h2>
+            <p class="text-secondary">Have a question or want to work together? Feel free to reach out!</p>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-lg-5">
+                <div class="contact-info-wrapper d-flex flex-column gap-3">
+                    <div class="info-card p-3 rounded-4 border border-secondary d-flex align-items-center gap-3">
+                        <div class="icon-box p-3 rounded-3 bg-dark border border-primary">
+                            <i class="bi bi-envelope text-primary"></i>
+                        </div>
+                        <div>
+                            <small class="text-secondary d-block">Email</small>
+                            <span class="fw-bold">hamza@example.com</span>
+                        </div>
+                    </div>
+
+                    <div class="info-card p-3 rounded-4 border border-secondary d-flex align-items-center gap-3">
+                        <div class="icon-box p-3 rounded-3 bg-dark border border-primary">
+                            <i class="bi bi-telephone text-primary"></i>
+                        </div>
+                        <div>
+                            <small class="text-secondary d-block">Phone</small>
+                            <span class="fw-bold">+1 234 567 8900</span>
+                        </div>
+                    </div>
+
+                    <div class="info-card p-3 rounded-4 border border-secondary d-flex align-items-center gap-3">
+                        <div class="icon-box p-3 rounded-3 bg-dark border border-primary">
+                            <i class="bi bi-geo-alt text-primary"></i>
+                        </div>
+                        <div>
+                            <small class="text-secondary d-block">Location</small>
+                            <span class="fw-bold">Alex, Egypt</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="quote-card mt-4 p-4 rounded-4 border-start border-primary border-4 bg-dark">
+                    <p class="fst-italic mb-2">"Let's create something amazing together. I'm always excited to work on innovative projects."</p>
+                    <span class="text-primary fw-bold">- Hamza Hemimy</span>
+                </div>
+            </div>
+
+            <div class="col-lg-7">
+                <div class="contact-form-container p-4 rounded-4 border border-secondary">
+                    <h3 class="text-primary mb-4">Send Message</h3>
+                    <form>
+                        <div class="mb-3">
+                            <label class="form-label text-secondary">Your Name</label>
+                            <input type="text" class="form-control custom-input" placeholder="John Doe">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label text-secondary">Your Email</label>
+                            <input type="email" class="form-control custom-input" placeholder="john@example.com">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label text-secondary">Your Message</label>
+                            <textarea class="form-control custom-input" rows="4" placeholder="Tell me about your project..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100 rounded-pill py-3 fw-bold mt-3">
+                            Send Message <i class="bi bi-send ms-2"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</section> -->
+    <footer class="py-5 border-top border-secondary">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <h2 class="footer-title fw-bold">Hamza Hemimy</h2>
+                    <p class="footer-description">Front-End Developer passionate about creating responsive, and user-friendly web experiences.</p>
+                </div>
+                <div class="col-md-3">
+                    <h5>Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-decoration-none text-secondary">Home</a></li>
+                        <li><a href="#" class="text-decoration-none text-secondary">About</a></li>
+                        <li><a href="#" class="text-decoration-none text-secondary">Projects</a></li>
+                        <li><a href="#" class="text-decoration-none text-secondary">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h5>Follow Me</h5>
+                    <div class="d-flex gap-3 h4">
+                        <a href="#" class="text-primary"><i class="bi bi-github"></i></a>
+                        <a href="#" class="text-primary"><i class="bi bi-linkedin"></i></a>
+                        <a href="#" class="text-primary"><i class="bi bi-twitter-x"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr>
+            <p class="text-center text-secondary">© 2026 Hamza Hemimy. Made with 💚 by Hamza</p>
+        </div>
+    </footer>
+
+    <button id="backToTop" class="btn btn-primary rounded-circle shadow">
+        <i class="bi bi-arrow-up"></i>
+    </button>
+
+    <!-- Scroll Progress Bar -->
+    <div id="scroll-progress">
+        <div id="scroll-progress-bar"></div>
+    </div>
+
+    <!-- Mouse Follower -->
+    <div id="mouse-follower"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
